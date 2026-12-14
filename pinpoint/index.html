@@ -52,8 +52,8 @@
       "name": "pinpoint",
       "operatingSystem": "Windows 10, Windows 11",
       "applicationCategory": "UtilitiesApplication",
-      "softwareVersion": "1.1.26",
-      "downloadUrl": "https://fflsworks.com/download/Pinpoint_v1.1.26_Portable.zip",
+      "softwareVersion": "1.2.0",
+      "downloadUrl": "https://fflsworks.com/download/Pinpoint_v1.2.0_Portable.zip",
       "description": "서버 친화적인 온디맨드 인덱싱 구조를 적용하여 공유 서버 부하를 방지하고 0.1초 만에 파일을 찾는 고성능 파일 검색기.",
       "offers": {
         "@type": "Offer",
@@ -126,11 +126,11 @@
                         <h2>■ 핵심 특장점 및 기능 (Key Features)</h2>
                         <ul>
                             <li><strong>공유 서버 부하 방지 (MFT 미사용)</strong>: 백그라운드에서 실시간으로 전체 파일 시스템을 추적하거나 감시하지 않아 불필요한 네트워크 트래픽과 디스크 I/O를 발생시키지 않습니다.</li>
-                            <li><strong>서버 친화적인 온디맨드 인덱싱</strong>: 동기화가 필요한 시점에만 효율적으로 인덱싱을 갱신해 동료들의 서버 이용 속도에 영향을 주지 않습니다.</li>
+                            <li><strong>서버 친화적인 온디맨드 인덱싱 &amp; 범위 갱신</strong>: 증분 갱신과 최근 3일/7일 범위 갱신, 드라이브 사전 검증 및 취소 롤백으로 공유 서버 부하와 인덱스 유실을 함께 방지합니다.</li>
                             <li><strong>스마트 백그라운드 메모리 자동 최적화</strong>: 최소화 시 메모리 트리머가 즉시 구동되어 물리 RAM 사용량을 최소 수준으로 관리합니다.</li>
-                            <li><strong>맞춤형 인덱싱 및 제외 경로 설정</strong>: 검색할 로컬 폴더나 네트워크 드라이브 경로만 선택 지정하고 임시 폴더·특정 확장자를 제외할 수 있습니다.</li>
-                            <li><strong>편리한 한글 초성 검색</strong>: 자음 입력만으로 한글 파일명을 실시간 검색합니다 (예: <code>'ㅂㄱㅅ'</code> → <code>'보고서'</code>).</li>
-                            <li><strong>기업 정보보안 규정 준수 (Zero Telemetry)</strong>: 100% 오프라인 독립 실행 구조이며, 인덱싱된 파일 경로는 로컬에서 SQLCipher로 암호화 보호됩니다.</li>
+                            <li><strong>맞춤형 타겟팅 인덱싱</strong>: 검색할 로컬 폴더나 네트워크 드라이브 경로만 선택 지정하며 숨김·시스템·오피스 임시 파일 노이즈를 자동 제외합니다.</li>
+                            <li><strong>편리한 한글 초성 및 다중 검색</strong>: 자음 초성(<code>'ㅂㄱㅅ'</code> → <code>'보고서'</code>), 확장자(<code>*.pdf</code>), 와일드카드 및 특수문자 정확 검색과 타이핑 시 진행 쿼리 즉시 취소를 지원합니다.</li>
+                            <li><strong>기업 정보보안 규정 준수 (Zero Telemetry)</strong>: 100% 오프라인 단일 통합 빌드이며, Windows DPAPI 랜덤 256비트 키 기반 SQLCipher AES-256 암호화, 위험 파일 경고 및 UNC/URI 실행 차단을 제공합니다.</li>
                         </ul>
                         <hr>
                         <h2>■ 시스템 요구사항 (System Requirements)</h2>
@@ -176,7 +176,7 @@
         const appLinks = {
             pinpoint: {
                 name: 'pinpoint',
-                download: '../download/Pinpoint_v1.1.26_Portable.zip',
+                download: '../download/Pinpoint_v1.2.0_Portable.zip',
                 store: 'https://apps.microsoft.com/detail/9p8nk1rbd49k?hl=ko-KR&gl=KR',
                 screenshots: [
                     '../screenshots EN/pinpoint/1.png',

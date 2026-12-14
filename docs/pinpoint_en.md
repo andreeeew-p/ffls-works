@@ -18,16 +18,16 @@ Instead of real-time active tracking, Pinpoint introduces a **server-friendly, o
 
 *   **Shared Server Load Prevention (Zero MFT overhead)**
     Pinpoint does not actively monitor or trace the entire file system in the background. This completely prevents unnecessary network traffic and disk I/O from overloading your shared drives and document servers.
-*   **Server-Friendly On-Demand Indexing**
-    Designed to update index databases only when synchronization is requested. It avoids large-scale network congestion, leaving your coworkers' server access speeds unaffected.
+*   **Server-Friendly On-Demand & Range-Based Indexing**
+    Updates index databases only on demand with low-overhead throttling, supporting incremental sync as well as 3-day/7-day targeted range sync. Pre-scan drive verification and cancellation rollback prevent both server congestion and index loss.
 *   **Smart Background Memory Optimization**
     A memory trimmer automatically engages the moment the application is minimized. It constricts physical RAM usage to a bare minimum, ensuring the background app does not monopolize resources.
-*   **Custom Indexing & Exclusion Paths**
-    Selectively specify local folders or network drive paths to scan, keeping index databases lightweight. Easily exclude specific temporary directories or file extensions.
-*   **Snappy Korean Choseung (Initial Consonant) Search**
-    Instantly matches filenames by typing only initial Korean consonants, drastically cutting down document lookup times (e.g., typing `'ㅂㄱㅅ'` instantly matches `'보고서'`).
+*   **Targeted Folder Indexing**
+    Selectively specify local folders or network drive paths to scan, keeping index databases lightweight while automatically filtering out hidden/system items and Office temporary files (`~$*`).
+*   **Snappy Korean Choseung & Multi-Pattern Search**
+    Instantly matches filenames by typing only initial Korean consonants (e.g., `'ㅂㄱㅅ'` matches `'보고서'`), alongside extension (`*.pdf`), wildcard (`*`, `?`), exact special-character (`_`, `%`) queries, and instant cancellation of in-flight queries as you type.
 *   **Strict Enterprise Information Security (Zero Telemetry)**
-    A 100% offline, standalone architecture with absolutely no telemetry or data harvesting. Furthermore, all indexed file paths are securely encrypted using SQLCipher on your local machine, fully meeting strict corporate security guidelines.
+    A 100% offline, standalone unified build with zero telemetry. Toggle SQLCipher AES-256 local DB encryption backed by a Windows DPAPI random 256-bit master key anytime in Settings, reinforced with executable/macro file warnings and UNC/URI launch blocking.
 
 ---
 
@@ -39,6 +39,12 @@ Instead of real-time active tracking, Pinpoint introduces a **server-friendly, o
 ---
 
 ## ■ Changelog
+
+### v1.2.0 *(2026-12-15)*
+*   **Unified Single Build**: Merged the separate Standard and Secure builds into one unified package; toggle AES-256 encryption mode anytime in Settings with 100% plain SQLite compatibility.
+*   **Security Hardening**: Migrated to a Windows DPAPI (`CurrentUser`) random 256-bit master key with seamless automatic migration for existing `v1.1.x` encrypted DBs, added DLL hijacking defense, expanded dangerous executable/macro file warnings, blocked UNC/URI execution, and switched "Open File Location" to Win32 Shell API.
+*   **Stability & Reliability**: Fixed a critical 3-day/7-day range scan bug when zero modified folders were found, added symlink/junction cycle guards and cancellation rollback, isolated the single-instance mutex per user session (`Local\`), and resolved restart mutex conflicts.
+*   **Search & Resource Optimization**: Added instant cancellation for in-flight search queries, isolated SQLCipher connection pools, added DB indexes, fixed SQL `LIKE` escaping for `%` and `_`, and introduced a lightweight diagnostic logger with automatic path/query/key masking.
 
 ### v1.1.26 *(2026-06-19)*
 *   Optimized search performance and UI virtualization to view large query results seamlessly without lag.
