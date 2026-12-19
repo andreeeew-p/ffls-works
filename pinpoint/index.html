@@ -48,18 +48,69 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "pinpoint",
-      "operatingSystem": "Windows 10, Windows 11",
-      "applicationCategory": "UtilitiesApplication",
-      "softwareVersion": "1.2.0",
-      "downloadUrl": "https://fflsworks.com/download/Pinpoint_v1.2.0_Portable.zip",
-      "description": "서버 친화적인 온디맨드 인덱싱 구조를 적용하여 공유 서버 부하를 방지하고 0.1초 만에 파일을 찾는 고성능 파일 검색기.",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "KRW"
-      }
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "pinpoint",
+          "url": "https://fflsworks.com/pinpoint/",
+          "operatingSystem": "Windows 10 (17763+), Windows 11 (x64 / ARM64)",
+          "applicationCategory": "UtilitiesApplication",
+          "softwareVersion": "1.2.0",
+          "isAccessibleForFree": true,
+          "inLanguage": ["ko", "en"],
+          "downloadUrl": "https://fflsworks.com/download/Pinpoint_v1.2.0_Portable.zip",
+          "sameAs": [
+            "https://apps.microsoft.com/detail/9p8nk1rbd49k?hl=ko-KR&gl=KR"
+          ],
+          "description": "서버 친화적인 온디맨드 인덱싱 구조를 적용하여 공유 서버 부하를 방지하고 0.1초 만에 파일을 찾는 고성능 파일 검색기.",
+          "featureList": [
+            "Server-friendly on-demand indexing with zero background MFT polling overhead",
+            "Incremental and 3-day/7-day range indexing with cancellation rollback",
+            "Instant Korean initial consonant (Choseung), extension, and wildcard search",
+            "Smart background memory trimming when minimized",
+            "100% offline unified build with optional AES-256 + Windows DPAPI local DB encryption"
+          ],
+          "publisher": {
+            "@type": "Organization",
+            "name": "FFLS Works",
+            "url": "https://fflsworks.com/"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "KRW"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Everything이나 기본 Windows 검색과 무엇이 다른가요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "실시간으로 파일 시스템(MFT)이나 네트워크 폴더를 끊임없이 감시하지 않고, 필요할 때만 저부하 스로틀링으로 인덱싱하는 온디맨드 방식을 사용하므로 사내 공유 드라이브(NAS)와 문서 서버에 백그라운드 부하를 주지 않습니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "무료 무설치 버전이며 회사 보안 환경에서 써도 안전한가요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "네. 텔레메트리와 외부 전송이 일절 없는 100% 오프라인 무료 빌드이며, 설정에서 Windows DPAPI 기반 랜덤 256비트 키 + SQLCipher AES-256 로컬 DB 암호화를 켜고 끌 수 있습니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "한글 초성 검색과 와일드카드 검색을 지원하나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "네. 자음 초성(ㅂㄱㅅ → 보고서), 확장자(*.pdf), 와일드카드(*, ?), 특수문자(_, %) 정확 검색을 실시간으로 지원합니다."
+              }
+            }
+          ]
+        }
+      ]
     }
     </script>
 </head>
@@ -137,6 +188,13 @@
                         <ul>
                             <li><strong>OS</strong>: Windows 10 버전 17763.0 이상 (64-bit)</li>
                             <li><strong>지원 플랫폼</strong>: Windows PC (x64 / ARM64)</li>
+                        </ul>
+                        <hr>
+                        <h2>■ 자주 묻는 질문 (FAQ)</h2>
+                        <ul>
+                            <li><strong>Q. Everything이나 기본 Windows 검색과 무엇이 다른가요?</strong> 실시간으로 파일 시스템(MFT)이나 네트워크 폴더를 끊임없이 감시하지 않고, 필요할 때만 저부하 스로틀링으로 인덱싱하는 온디맨드 방식을 사용하므로 사내 공유 드라이브(NAS)와 문서 서버에 백그라운드 부하를 주지 않습니다.</li>
+                            <li><strong>Q. 무료 무설치 버전이며 회사 보안 환경에서 써도 안전한가요?</strong> 네. 텔레메트리와 외부 전송이 일절 없는 100% 오프라인 무료 빌드이며, 설정에서 Windows DPAPI 기반 랜덤 256비트 키 + SQLCipher AES-256 로컬 DB 암호화를 켜고 끌 수 있습니다.</li>
+                            <li><strong>Q. 한글 초성 검색과 와일드카드 검색을 지원하나요?</strong> 네. 자음 초성(<code>ㅂㄱㅅ</code> → <code>보고서</code>), 확장자(<code>*.pdf</code>), 와일드카드(<code>*</code>, <code>?</code>), 특수문자(<code>_</code>, <code>%</code>) 정확 검색을 실시간으로 지원합니다.</li>
                         </ul>
                     </div>
                 </div>

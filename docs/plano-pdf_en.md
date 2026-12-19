@@ -40,6 +40,19 @@ Plano PDF skips browser bloat and cloud dependencies, combining **native desktop
 
 ---
 
+## ■ FAQ
+
+*   **Q. Is Plano PDF really free without watermarks, ads, or page limits?**
+    Yes. Plano PDF is 100% free with zero watermarks, zero ads, no mandatory accounts, no subscriptions, and no locked features.
+*   **Q. Are confidential PDFs ever uploaded to external servers?**
+    No. All viewing, editing, signing, redaction, compression, and Windows OCR run 100% locally offline on your PC with zero cloud uploads or telemetry.
+*   **Q. Can I edit existing PDF text directly without Adobe Acrobat?**
+    Yes. Plano PDF performs true text object replacement (not whiteout cover-ups) while preserving backgrounds, tables, and CMYK colors, and includes Smart Eraser and offline OCR for scanned documents.
+*   **Q. Is permanently redacted sensitive data truly unrecoverable?**
+    Yes. Forensic permanent redaction strips underlying text operators, overlapping image pixels, and annotations so redacted content cannot be copied, searched, or extracted.
+
+---
+
 ## ■ Changelog
 
 ### v1.0.0 *(2026-12-19)*

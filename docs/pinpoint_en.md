@@ -38,6 +38,17 @@ Instead of real-time active tracking, Pinpoint introduces a **server-friendly, o
 
 ---
 
+## ■ FAQ
+
+*   **Q. How is pinpoint different from Everything or Windows Search?**
+    Instead of continuously polling file systems (MFT) or network shares in the background, pinpoint uses throttled on-demand indexing—keeping shared NAS and document servers completely free of background load.
+*   **Q. Is it free, portable, and safe for corporate environments?**
+    Yes. It is a 100% free, offline, standalone portable build with zero telemetry, optional SQLCipher AES-256 local DB encryption powered by Windows DPAPI random 256-bit keys, and executable/UNC safety guards.
+*   **Q. Does it support Korean initial consonant (Choseung) and wildcard search?**
+    Yes. It matches Korean Choseung queries (`ㅂㄱㅅ` → `보고서`), file extensions (`*.pdf`), wildcards (`*`, `?`), and exact special characters (`_`, `%`) instantaneously.
+
+---
+
 ## ■ Changelog
 
 ### v1.2.0 *(2026-12-15)*

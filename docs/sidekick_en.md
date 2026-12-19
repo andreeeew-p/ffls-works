@@ -41,6 +41,17 @@ Two distinct interface modes are provided to seamlessly blend into your workspac
 
 ---
 
+## ■ FAQ
+
+*   **Q. Does screen text extraction (OCR) require internet or cloud APIs?**
+    No. All OCR processing runs 100% locally offline on your Windows PC, so captured screen images and text never leave your device.
+*   **Q. Is sidekick free and portable without ads or tracking?**
+    Yes. It is 100% free with zero ads, zero telemetry, and no accounts required—available as a standalone portable package or via the Microsoft Store.
+*   **Q. Can it stay out of the way while I work?**
+    Yes. Switch between Always-on-Top Side-Pin mode and Background Tray mode while keeping global hotkeys (`Alt+1–9`, `Alt+S`) active at all times.
+
+---
+
 ## ■ Changelog
 
 ### v1.6.0.0 *(2026-06-30)*

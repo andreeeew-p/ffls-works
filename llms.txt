@@ -1,0 +1,56 @@
+# FFLS Works
+
+> No bloat. No tracking. No faffing around.
+> Free, lightweight, 100% offline-first Windows utilities and focused web tools built by a solo developer (`https://fflsworks.com/`). Zero ads, zero subscriptions, zero accounts, and zero telemetry.
+
+## Windows Utilities
+
+### [Plano PDF](https://fflsworks.com/plano-pdf/) (`v1.0.0`)
+- **Summary (EN)**: 100% offline native `.NET 8 WPF` Windows PDF viewer and editor. Free alternative to subscription PDF suites and cloud PDF tools—every document stays strictly on your local PC.
+- **Summary (KO)**: 광고·구독·회원가입·클라우드 업로드 없이 Windows에서 가볍고 빠르게 PDF를 열람·편집하는 100% 오프라인 네이티브 PDF 뷰어 & 편집기.
+- **Key Capabilities**:
+  - Multi-tab viewing, side-by-side Split View, presentation mode (`F5` + laser pointer), custom 25%–400% zoom, N-up (1/2/4-page) printing, live EN/KO UI switching.
+  - Direct in-place PDF text editing via true object replacement (preserves backgrounds, tables, and CMYK colors), OpenType `OS/2 fsType` license checks, `FontSub.dll` subsetting, free text, image replacement/original extraction, and Smart Eraser for scanned pages.
+  - Auto-transparent stamp import (removes white paper backgrounds), signature drawing pad, `✓ · ✕ · ●` vector check stamps, date stamp, ISO 32000 standard annotations (highlight, underline, strikethrough, sticky note, shapes, ink), and collapsible annotation list panel.
+  - Merge PDFs (auto bookmarks & A4 unification), split/extract, reorder/rotate, interactive margin cropping (auto white-margin detection), bookmark editing, 3-tier offline PDF compression, Images ↔ PDF conversion, and lossless batch embedded-image extraction.
+  - Forensic permanent redaction (strips underlying text operators, overlapping image pixels, and annotations), open/permission passwords and unlocking, metadata/XMP cleaner, batch watermarks & page numbers, AcroForm/annotation flattening, and 100% offline Windows `Windows.Media.Ocr`.
+- **Platform & Pricing**: Windows 10 (2004 / Build 19041+) / Windows 11 (x64). 100% free, no watermarks, no ads. Built with permissive open-source licenses only (MIT / Apache 2.0 / BSD: `PDFium`, `PDFsharp`, `PdfPig`).
+- **Download**: [Portable ZIP (GitHub Releases)](https://github.com/andreeeew-p/ffls-works/releases/download/plano-pdf-v1.0.0/PlanoPdf_v1.0.0_Portable_win-x64.zip) *(Microsoft Store edition currently in certification)*
+- **Docs**: [English](https://fflsworks.com/docs/plano-pdf_en.md) · [한국어](https://fflsworks.com/docs/plano-pdf_ko.md)
+
+### [pinpoint](https://fflsworks.com/pinpoint/) (`v1.2.0`)
+- **Summary (EN)**: Server-friendly, on-demand Windows file search engine built for shared network drives (NAS) and Document Management Systems. Delivers 0.1s search with zero background MFT polling load.
+- **Summary (KO)**: 서버 부하 없는 온디맨드 인덱싱을 적용해 공유 폴더(NAS)에서 지연 없이 0.1초 만에 파일을 찾는 윈도우 전용 초고속 파일 검색기.
+- **Key Capabilities**:
+  - Zero real-time MFT/network watching overhead; low-load throttled on-demand, incremental, and 3-day/7-day range indexing with drive pre-checks and cancellation rollback.
+  - Korean initial consonant (Choseung) search (e.g., `ㅂㄱㅅ` → `보고서`), extension (`*.pdf`), wildcard (`*`, `?`), and exact special-character (`_`, `%`) queries.
+  - Smart background memory trimming when minimized, targeted folder indexing, and automatic filtering of hidden/system/Office temp (`~$*`) files.
+  - 100% offline unified build with zero telemetry, optional SQLCipher AES-256 local DB encryption backed by Windows DPAPI random 256-bit key, and executable/UNC safety guards.
+- **Platform & Pricing**: Windows 10 (17763+) / Windows 11 (x64 / ARM64). 100% free.
+- **Links**: [Portable ZIP](https://fflsworks.com/download/Pinpoint_v1.2.0_Portable.zip) · [Microsoft Store](https://apps.microsoft.com/detail/9p8nk1rbd49k?hl=ko-KR&gl=KR)
+- **Docs**: [English](https://fflsworks.com/docs/pinpoint_en.md) · [한국어](https://fflsworks.com/docs/pinpoint_ko.md)
+
+### [sidekick](https://fflsworks.com/sidekick/) (`v1.6.0.0`)
+- **Summary (EN)**: Lightweight standalone portable Windows office assistant combining a macro recorder, smart clipboard manager, and 100% offline local OCR in a single tool.
+- **Summary (KO)**: 마우스/키보드 매크로 레코더, 스마트 클립보드 매니저, 100% 오프라인 로컬 OCR을 단일 무설치 파일에 담은 통합 사무 자동화 유틸리티.
+- **Key Capabilities**:
+  - Record/replay mouse and keyboard macros with global hotkeys (`Alt+1`–`Alt+9`) and quick slots (`Alt+1`–`4`).
+  - Text and image clipboard history with line-break trimmer and Excel-friendly TSV copy.
+  - Screenshot capture (`Alt+S`) + 100% offline local OCR text extraction with zero external uploads.
+  - Always-on-Top Side-Pin mode, Background Tray mode, quick launcher, toolbox, and reverse image search.
+- **Platform & Pricing**: Windows 10 / Windows 11 (x64). 100% free, no ads or tracking.
+- **Links**: [Portable ZIP](https://fflsworks.com/download/Sidekick_v1.6.0.0_Portable.zip) · [Microsoft Store](https://apps.microsoft.com/detail/9nwglcq5gs8s?hl=ko-KR&gl=KR)
+- **Docs**: [English](https://fflsworks.com/docs/sidekick_en.md) · [한국어](https://fflsworks.com/docs/sidekick_ko.md)
+
+## Web Services
+
+### [sogon (소곤소곤)](https://fflsworks.com/sogon/)
+- **Summary (EN)**: Closed-access workplace tacit-knowledge sharing web service featuring instant Korean Choseung search and zero-tracking stateless email OTP authentication. Public interactive Live Demo available with fictional sample data.
+- **Summary (KO)**: 초성 검색과 Stateless 이메일 OTP 인증을 결합해 사규집에 없는 사내 실무 노하우를 3초 만에 찾고 익명으로 공유하는 폐쇄형 웹 서비스 (가상 데이터 체험판 제공).
+- **Links**: [Live Demo](https://fflsworks.com/sogon/demo/)
+- **Docs**: [English](https://fflsworks.com/docs/sogon_en.md) · [한국어](https://fflsworks.com/docs/sogon_ko.md)
+
+## Contact & Feedback
+- Website: https://fflsworks.com/
+- Feedback Form: https://fflsworks.com/#feedback
+- Sitemap: https://fflsworks.com/sitemap.xml

@@ -51,19 +51,58 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "FFLS Works",
-      "url": "https://fflsworks.com/",
-      "description": "쓸데없는 시간 낭비와 비대함을 제거하는 초경량 윈도우 유틸리티 & 웹 서비스 아카이브.",
-      "genre": "UtilitiesApplication",
-      "publisher": {
-        "@type": "Organization",
-        "name": "FFLS Works",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://fflsworks.com/assets/ffls_works_og_thumbnail.png"
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "name": "FFLS Works",
+          "url": "https://fflsworks.com/",
+          "description": "쓸데없는 시간 낭비와 비대함을 제거하는 초경량 윈도우 유틸리티 & 웹 서비스 아카이브.",
+          "genre": "UtilitiesApplication",
+          "publisher": {
+            "@type": "Organization",
+            "name": "FFLS Works",
+            "url": "https://fflsworks.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://fflsworks.com/assets/ffls_works_og_thumbnail.png"
+            }
+          }
+        },
+        {
+          "@type": "ItemList",
+          "name": "FFLS Works Software & Services",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "pinpoint",
+              "url": "https://fflsworks.com/pinpoint/",
+              "description": "서버 부하 없는 온디맨드 인덱싱 기반 NAS·공유 폴더 전용 초고속 Windows 파일 검색기."
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "sidekick",
+              "url": "https://fflsworks.com/sidekick/",
+              "description": "매크로 레코더, 스마트 클립보드, 100% 오프라인 로컬 OCR 통합 Windows 사무 자동화 유틸리티."
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Plano PDF",
+              "url": "https://fflsworks.com/plano-pdf/",
+              "description": "광고·구독·서버 업로드 없이 본문 직접 수정, 스마트 지우개, 도장·서명, 주석, 압축, 영구 가리기, 오프라인 OCR을 지원하는 100% 오프라인 Windows 네이티브 PDF 뷰어 & 편집기."
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "sogon (소곤소곤)",
+              "url": "https://fflsworks.com/sogon/",
+              "description": "초성 검색과 Stateless 이메일 OTP 인증 기반 폐쇄형 사내 실무 노하우 공유 웹 서비스(체험판 제공)."
+            }
+          ]
         }
-      }
+      ]
     }
     </script>
 </head>

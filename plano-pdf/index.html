@@ -48,18 +48,75 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "Plano PDF",
-      "operatingSystem": "Windows 10, Windows 11",
-      "applicationCategory": "UtilitiesApplication",
-      "softwareVersion": "1.0.0",
-      "downloadUrl": "https://github.com/andreeeew-p/ffls-works/releases/download/plano-pdf-v1.0.0/PlanoPdf_v1.0.0_Portable_win-x64.zip",
-      "description": "광고·구독·서버 업로드 없이 Windows에서 빠르고 가볍게 PDF를 열람·편집하는 100% 오프라인 네이티브 PDF 뷰어 및 편집기.",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "KRW"
-      }
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Plano PDF",
+          "url": "https://fflsworks.com/plano-pdf/",
+          "operatingSystem": "Windows 10 (2004+), Windows 11 (x64)",
+          "applicationCategory": "UtilitiesApplication",
+          "softwareVersion": "1.0.0",
+          "isAccessibleForFree": true,
+          "inLanguage": ["ko", "en"],
+          "downloadUrl": "https://github.com/andreeeew-p/ffls-works/releases/download/plano-pdf-v1.0.0/PlanoPdf_v1.0.0_Portable_win-x64.zip",
+          "description": "광고·구독·서버 업로드 없이 Windows에서 빠르고 가볍게 PDF를 열람·편집하는 100% 오프라인 네이티브 PDF 뷰어 및 편집기.",
+          "featureList": [
+            "100% offline local processing with zero accounts, ads, or telemetry",
+            "Direct in-place PDF text editing via object replacement preserving CMYK colors",
+            "Smart Eraser for scanned PDFs (boundary interpolation, border median, eyedropper)",
+            "Auto-transparent stamp import, signature drawing pad, and ISO 32000 annotations",
+            "Merge, split, crop margins, 3-tier PDF compression, and Images to PDF conversion",
+            "Forensic permanent redaction, password/permission controls, metadata cleaner, and offline Windows OCR"
+          ],
+          "publisher": {
+            "@type": "Organization",
+            "name": "FFLS Works",
+            "url": "https://fflsworks.com/"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "KRW"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "무료인데 워터마크, 광고, 페이지 수 제한이 있나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "아니요. Plano PDF는 100% 무료로 배포되며 워터마크, 광고, 회원가입, 유료 구독, 기능 제한이 전혀 없습니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "회사 기밀이나 개인 PDF를 편집해도 외부 서버로 전송되지 않나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "네, 절대 전송되지 않습니다. 모든 열람·편집·서명·영구 가리기·압축·OCR 작업이 사용자 PC 내부에서만 100% 오프라인으로 처리됩니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Adobe Acrobat 없이 기존 PDF 본문 글자를 직접 수정할 수 있나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "네. 흰 박스로 덮어쓰는 화이트아웃 방식이 아니라 기존 텍스트 객체를 직접 교체하는 방식으로, 배경·표·CMYK 색상을 보존하면서 수정할 수 있으며 스캔본은 스마트 지우개와 오프라인 OCR로 편집·검색할 수 있습니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "영구 가리기(Redaction)로 지운 주민번호나 민감 정보는 정말 복구할 수 없나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "네. 단순 검정 도형을 덮는 방식이 아니라 내부 텍스트 연산자, 겹치는 이미지 픽셀, 주석까지 영구 삭제하므로 복사·검색·텍스트 추출로 복구할 수 없습니다."
+              }
+            }
+          ]
+        }
+      ]
     }
     </script>
 </head>
@@ -138,6 +195,14 @@
                             <li><strong>OS</strong>: Windows 10 버전 2004 (Build 19041) 이상 / Windows 11 (64-bit)</li>
                             <li><strong>지원 플랫폼</strong>: Windows PC (x64, 무설치 Portable 패키지)</li>
                             <li><strong>무결성 검증 (SHA-256)</strong>: <code>44509FCBEF77CEF18BDEABBB9777EDDE0917ECDCED4044970231E6E3307C6782</code></li>
+                        </ul>
+                        <hr>
+                        <h2>■ 자주 묻는 질문 (FAQ)</h2>
+                        <ul>
+                            <li><strong>Q. 무료인데 워터마크, 광고, 페이지 수 제한이 있나요?</strong> 아니요. Plano PDF는 100% 무료로 배포되며 워터마크, 광고, 회원가입, 유료 구독, 기능 제한이 전혀 없습니다.</li>
+                            <li><strong>Q. 회사 기밀이나 개인 PDF를 편집해도 외부 서버로 전송되지 않나요?</strong> 네, 절대 전송되지 않습니다. 모든 열람·편집·서명·영구 가리기·압축·OCR 작업이 사용자 PC 내부에서만 100% 오프라인으로 처리됩니다.</li>
+                            <li><strong>Q. Adobe Acrobat 없이 기존 PDF 본문 글자를 직접 수정할 수 있나요?</strong> 네. 흰 박스로 덮어쓰는 화이트아웃 방식이 아니라 기존 텍스트 객체를 직접 교체하는 방식으로, 배경·표·CMYK 색상을 보존하면서 수정할 수 있으며 스캔본은 스마트 지우개와 오프라인 OCR로 편집·검색할 수 있습니다.</li>
+                            <li><strong>Q. 영구 가리기(Redaction)로 지운 주민번호나 민감 정보는 정말 복구할 수 없나요?</strong> 네. 단순 검정 도형을 덮는 방식이 아니라 내부 텍스트 연산자, 겹치는 이미지 픽셀, 주석까지 영구 삭제하므로 복사·검색·텍스트 추출로 복구할 수 없습니다.</li>
                         </ul>
                     </div>
                 </div>
