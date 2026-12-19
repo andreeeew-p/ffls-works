@@ -781,12 +781,14 @@ a:hover {
     font-size: 0.85rem;
     border: 1px solid var(--border-color);
     color: var(--text-primary);
+    overflow-wrap: anywhere;
 }
 
 .markdown-body pre code {
     display: block;
     padding: 16px;
     overflow-x: auto;
+    overflow-wrap: normal;
     background: var(--bg-sub);
     border: 1px solid var(--border-color);
     border-radius: 6px;
